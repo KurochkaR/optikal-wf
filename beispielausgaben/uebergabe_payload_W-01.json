@@ -1,0 +1,29 @@
+{
+  "payload_version": 1,
+  "simulated": true,
+  "status": "UEBERGEBEN_SIMULIERT",
+  "hinweis": "Nur an die simulierte Schnittstelle übergeben. Nichts wurde veröffentlicht.",
+  "idempotency_key": "W-01-e14bbd8ca18a6111",
+  "idea_id": "W-01",
+  "post_version": 2,
+  "content_hash": "e14bbd8ca18a611176c598b53cebb215200a1b77278f10c4cb4d67cc00fab298",
+  "approval": {
+    "approver": "Person A",
+    "approved_at": "2026-11-28T09:00:00+01:00"
+  },
+  "handed_over_at": "2026-11-28T09:00:00+01:00",
+  "items": [
+    {
+      "channel": "instagram",
+      "text": "Du kommst aus der Kälte ins Warme und siehst erst mal nichts? Das passiert, wenn warme, feuchte Luft auf kalte Gläser trifft. Drei Dinge, die im Alltag helfen können:\n\n1️⃣ Lauwarm reinigen: ein Tropfen mildes Spülmittel, gründlich abspülen, mit sauberem Mikrofasertuch trocknen. (Bei beschichteten Gläsern vorher bei uns nachfragen.)\n2️⃣ Schal unter den Brillenrand: Die Atemluft soll nicht nach oben zu den Gläsern strömen.\n3️⃣ Passform checken lassen: Sitzt die Brille sehr nah am Gesicht, beschlägt sie schneller. Wir justieren Nasenpads und Bügel.\n\nSpeichern lohnt sich, spätestens beim nächsten Kälteeinbruch. 😉\nTermin für den Brillencheck: https://example.com/termin?utm_source=instagram&utm_medium=social&utm_campaign=kw49-beschlagene-brille (Link auch in der Bio)\n\n#brille #optiker #winter #brillenpflege",
+      "media_ref": "media/w01_instagram_v1.mp4",
+      "scheduled_at": "2026-12-01T17:30:00+01:00"
+    },
+    {
+      "channel": "tiktok",
+      "text": "Brille beschlägt, sobald du reinkommst? 🥶 3 Tipps in 30 Sekunden: lauwarm reinigen, Schal richtig tragen, Passform checken lassen. (Bei beschichteten Gläsern vorher kurz bei uns nachfragen.) Wir schauen gern drauf: https://example.com/termin?utm_source=tiktok&utm_medium=social&utm_campaign=kw49-beschlagene-brille #brille #winter #optiker #beschlageneBrille",
+      "media_ref": "media/w01_tiktok_v1.mp4",
+      "scheduled_at": "2026-12-01T17:30:00+01:00"
+    }
+  ]
+}

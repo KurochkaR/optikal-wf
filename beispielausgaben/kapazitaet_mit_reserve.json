@@ -1,0 +1,67 @@
+{
+  "ausgewaehlt": [
+    "W-01",
+    "W-02",
+    "W-03",
+    "R-01"
+  ],
+  "personen": {
+    "Person A": {
+      "verfuegbar_min": 90,
+      "geplant_min": 105,
+      "puffer_min": -15,
+      "auslastung_prozent": 117,
+      "status": "UEBERSCHRITTEN"
+    },
+    "Person B": {
+      "verfuegbar_min": 150,
+      "geplant_min": 150,
+      "puffer_min": 0,
+      "auslastung_prozent": 100,
+      "status": "ok"
+    }
+  },
+  "ok": false,
+  "warnungen": [
+    "Person A: 105 min geplant, nur 90 min verfügbar (+15 min über Budget). Das Budget wird nicht erhöht."
+  ],
+  "alternativen": [
+    {
+      "typ": "verschieben",
+      "verschiebe": "R-01",
+      "belastung_min": {
+        "Person A": 80,
+        "Person B": 120
+      },
+      "begruendung": "R-01 (reserve) auf die Folgewoche verschieben; Reserven werden nur als Ersatz, nicht zusätzlich umgesetzt."
+    },
+    {
+      "typ": "tausch",
+      "entferne": "W-02",
+      "ersetze_durch": "R-02",
+      "belastung_min": {
+        "Person A": 90,
+        "Person B": 150
+      },
+      "begruendung": "R-02 ersetzt W-02; beide Budgets bleiben eingehalten."
+    },
+    {
+      "typ": "verschieben",
+      "verschiebe": "W-01",
+      "belastung_min": {
+        "Person A": 85,
+        "Person B": 90
+      },
+      "begruendung": "Priorität W-01 verschieben; Rest passt in beide Budgets."
+    },
+    {
+      "typ": "verschieben",
+      "verschiebe": "W-02",
+      "belastung_min": {
+        "Person A": 60,
+        "Person B": 130
+      },
+      "begruendung": "Priorität W-02 verschieben; Rest passt in beide Budgets."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+TESTPROTOKOLL (ausgeführt mit Kernlogik, KI simuliert)
+
+TEST 1: Freigegebener Beitrag wird genau einmal übergeben
+  Eingabe:  W-01 vollständig (Medien gesetzt), submit durch Person B, approve durch Person A mit aktuellem Hash; dann publish ×3 (zweimal gleiche Instanz, einmal nach Neustart)
+  Ergebnis: 1. uebergeben_simuliert (neu=True); 2. bereits_uebergeben (neu=False); 3. bereits_uebergeben (neu=False); Dateien in outbox/: ['W-01-286603b666bffd65.json']
+
+TEST 2a: Fehlende Freigabe verhindert die Übergabe
+  Eingabe:  W-01 mit Medien, aber nur Entwurf (nie eingereicht/freigegeben), publish
+  Ergebnis: HTTP 409 NICHT_FREIGEGEBEN: Übergabe nur aus 'freigegeben', aktuell 'entwurf'. {'zustand': 'entwurf', 'fehlend': []}
+
+TEST 2b: Fehlende Medienreferenz verhindert Einreichung und Übergabe
+  Eingabe:  W-01: nur TikTok hat media_ref, Instagram nicht; submit, danach publish
+  Ergebnis: submit -> HTTP 422 UNVOLLSTAENDIG: Beitrag ist nicht vollständig zugeordnet. {'fehlend': ['instagram.media_ref']} | publish -> HTTP 409 NICHT_FREIGEGEBEN: Übergabe nur aus 'freigegeben', aktuell 'entwurf'. {'zustand': 'entwurf', 'fehlend': ['instagram.media_ref']}
+
+TEST 2c: Manipulierter Datensatz (Medienreferenz nachträglich entfernt)
+  Eingabe:  state.json von Hand geändert: instagram.media_ref = null bei freigegebenem Beitrag; publish; danach zusätzlich Freigabe-Hash angepasst; publish
+  Ergebnis: 1. HTTP 409 HASH_ABWEICHUNG: Freigabe passt nicht zum aktuellen Inhalt. Neue Prüfung nötig. | 2. HTTP 422 UNVOLLSTAENDIG: Beitrag ist nicht vollständig zugeordnet. {'fehlend': ['instagram.media_ref']}
+
+TEST 3: Textänderung nach Freigabe erfordert erneute Freigabe
+  Eingabe:  W-01 freigegeben (Version n); Text von TikTok ergänzt (Version n+1); publish; erneut submit; approve mit ALTEM Hash; approve mit neuem Hash; publish
+  Ergebnis: nach Änderung: Zustand=entwurf, Version=3, Freigabe=None | publish -> HTTP 409 NICHT_FREIGEGEBEN: Übergabe nur aus 'freigegeben', aktuell 'entwurf'. {'zustand': 'entwurf', 'fehlend': []} | approve alter Hash -> HTTP 409 HASH_ABWEICHUNG: Die Freigabe bezieht sich nicht auf die aktuelle Version. {'aktuell': '0434f40b8c8e43395622fec653c5d83f796a7c687365f6c0efec30275bb403a7', 'uebergeben': '286603b666bffd65f8e8aa6db0343c398695bcd4a1a7ae2dde472459c0efb943'} | approve neuer Hash -> Zustand=freigegeben, Version=3 | publish -> uebergeben_simuliert, Payload enthält neuen Text: True
+
+TEST 4: Überschrittenes Personenzeitbudget
+  Eingabe:  Auswahl W-01, W-02, W-03 (Prioritäten) und zusätzlich Reserve R-01
+  Ergebnis: Nur Prioritäten: A 80/90, B 120/150, ok=True | Mit R-01: A 105/90 (UEBERSCHRITTEN), B 150/150 (ok) | Warnung: ['Person A: 105 min geplant, nur 90 min verfügbar (+15 min über Budget). Das Budget wird nicht erhöht.'] | Alternativen: [('verschieben', 'R-01'), ('tausch', 'W-02'), ('verschieben', 'W-01'), ('verschieben', 'W-02')] | Budgets danach unverändert: {'Person A': 90, 'Person B': 150}
+
+TEST 5: Eigenfreigabe und Freigabe falscher Version
+  Eingabe:  W-01 zur Prüfung; approve durch Autor:in Person B; approve durch Person A mit erfundenem Hash
+  Ergebnis: HTTP 403 EIGENFREIGABE: Vier-Augen-Prinzip: Autor:in darf nicht selbst freigeben. | HTTP 409 HASH_ABWEICHUNG: Die Freigabe bezieht sich nicht auf die aktuelle Version. {'aktuell': '286603b666bffd65f8e8aa6db0343c398695bcd4a1a7ae2dde472459c0efb943', 'uebergeben': '0000000000000000000000000000000000000000000000000000000000000000'}
+
+TEST 6: Ungültige strukturierte KI-Ausgabe
+  Eingabe:  Mock liefert Plan mit 4 Ideen, 'bestaetigt' bei Einzelfund ohne Kennzahlen und erhöhtem Budget A=120
+  Ergebnis: HTTP 422 KI_AUSGABE_UNGUELTIG: Plan-Ausgabe der KI ist ungültig; nichts wurde gespeichert. {'fehler': ['personenzeiten_min_pro_woche: Plan verändert die verfügbaren Personenzeiten – nicht erlaubt', "ideen: Genau 5 Ideen erforderlich; Genau 2 Reserven erforderlich; Value error, W-01: 'bestaetigt' braucht ≥2 Funde mit vollständigen Kennzahlen (fehlende bleiben unbekannt)"]}

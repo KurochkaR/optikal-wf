@@ -1,0 +1,6 @@
+[1] Plan erzeugt (simuliert): ['W-01', 'W-02', 'W-03', 'R-01', 'R-02'], Kapazität ok=True
+[2] Kapazität mit zusätzlicher Reserve R-01 geprüft -> Warnung für Person A (kapazitaet_mit_reserve.json)
+[3] Briefing W-01 erzeugt und validiert (briefing_W-01.json)
+[4] W-01: freigegeben (Hash e14bbd8ca18a…) -> uebergeben_simuliert; erneuter Lauf -> bereits_uebergeben
+[5] W-02 zur Prüfung, W-03 Entwurf (Medienreferenz fehlt noch)
+[6] Wochenübersicht geschrieben (wochenuebersicht_KW49.txt), NICHT versendet

@@ -1,0 +1,163 @@
+{
+  "kw": 49,
+  "begruendung": "Drei Prioritäten decken alle vier Kanäle ab und passen zu Advent und dunkler Jahreszeit. Die Inspirationsfunde sind Einzelbeobachtungen ohne Kennzahlen und gelten nur als Anregung, nicht als bestätigter Trend. Reserven sind nicht zeitkritisch und ersetzen bei Bedarf eine Priorität, kommen aber nicht zusätzlich obendrauf.",
+  "ideen": [
+    {
+      "id": "W-01",
+      "rolle": "prio",
+      "thema": "Beschlagene Brille im Winter: 3 Tipps",
+      "kanaele": [
+        "tiktok",
+        "instagram"
+      ],
+      "format": "Kurzvideo ca. 30 s (Hochformat)",
+      "owner": "Person B",
+      "supporter": "Person A",
+      "termine": {
+        "tiktok": "2026-12-01T17:30:00+01:00",
+        "instagram": "2026-12-01T17:30:00+01:00"
+      },
+      "aufwand_min": {
+        "Person A": 20,
+        "Person B": 60
+      },
+      "status": "geplant",
+      "inspiration_ids": [
+        "INSP-001"
+      ],
+      "evidenz": "einzelfund_unbestaetigt",
+      "begruendung": "Saisonal und alltagsnützlich; eine Produktion ergibt zwei Videovarianten. Aufwendigster Beitrag, daher bei Person B mit dem größeren Budget."
+    },
+    {
+      "id": "W-02",
+      "rolle": "prio",
+      "thema": "Adventsgeschenk: Sehtest und Gutschein",
+      "kanaele": [
+        "instagram",
+        "facebook"
+      ],
+      "format": "Karussell (5 Slides) und Bild-Post",
+      "owner": "Person A",
+      "supporter": "Person B",
+      "termine": {
+        "instagram": "2026-12-03T11:00:00+01:00",
+        "facebook": "2026-12-03T12:00:00+01:00"
+      },
+      "aufwand_min": {
+        "Person A": 45,
+        "Person B": 20
+      },
+      "status": "geplant",
+      "inspiration_ids": [
+        "INSP-002"
+      ],
+      "evidenz": "einzelfund_unbestaetigt",
+      "begruendung": "Verbindet den Anlass Advent mit dem Angebot; gestalterisch, aber überschaubar im Aufwand."
+    },
+    {
+      "id": "W-03",
+      "rolle": "prio",
+      "thema": "Sehkomfort bei Bildschirmarbeit im Jahresendspurt",
+      "kanaele": [
+        "linkedin"
+      ],
+      "format": "Text-Post mit einer Grafik",
+      "owner": "Person B",
+      "supporter": "Person A",
+      "termine": {
+        "linkedin": "2026-12-02T08:30:00+01:00"
+      },
+      "aufwand_min": {
+        "Person A": 15,
+        "Person B": 40
+      },
+      "status": "geplant",
+      "inspiration_ids": [
+        "INSP-003"
+      ],
+      "evidenz": "einzelfund_unbestaetigt",
+      "begruendung": "Einziger LinkedIn-Beitrag; erreicht Berufstätige und Arbeitgeber (Z1, Z4)."
+    },
+    {
+      "id": "R-01",
+      "rolle": "reserve",
+      "thema": "Mythen zur Brillenpflege",
+      "kanaele": [
+        "instagram",
+        "tiktok"
+      ],
+      "format": "Kurzvideo",
+      "owner": "Person A",
+      "supporter": "Person B",
+      "termine": {
+        "instagram": "2026-12-04T11:00:00+01:00",
+        "tiktok": "2026-12-04T11:00:00+01:00"
+      },
+      "aufwand_min": {
+        "Person A": 25,
+        "Person B": 30
+      },
+      "status": "reserve",
+      "inspiration_ids": [],
+      "evidenz": "keine",
+      "begruendung": "Zeitlich unkritisch; Termin ist frühestens Fr 04.12. und nur bei Aktivierung gültig."
+    },
+    {
+      "id": "R-02",
+      "rolle": "reserve",
+      "thema": "Kundenfrage: Eingewöhnung Gleitsichtbrille",
+      "kanaele": [
+        "facebook",
+        "instagram"
+      ],
+      "format": "Post und Karussell",
+      "owner": "Person A",
+      "supporter": "Person B",
+      "termine": {
+        "facebook": "2026-12-05T10:00:00+01:00",
+        "instagram": "2026-12-05T10:00:00+01:00"
+      },
+      "aufwand_min": {
+        "Person A": 30,
+        "Person B": 20
+      },
+      "status": "reserve",
+      "inspiration_ids": [
+        "INSP-004"
+      ],
+      "evidenz": "einzelfund_unbestaetigt",
+      "begruendung": "Zeitlich unkritisch; Termin ist frühestens Sa 05.12. und nur bei Aktivierung gültig."
+    }
+  ],
+  "ki_quelle": {
+    "anbieter": "MockAIProvider (feste Testantworten)",
+    "simuliert": true,
+    "hinweis": "Feste Testantwort, keine echte KI-Generierung."
+  },
+  "kapazitaet": {
+    "ausgewaehlt": [
+      "W-01",
+      "W-02",
+      "W-03"
+    ],
+    "personen": {
+      "Person A": {
+        "verfuegbar_min": 90,
+        "geplant_min": 80,
+        "puffer_min": 10,
+        "auslastung_prozent": 89,
+        "status": "ok"
+      },
+      "Person B": {
+        "verfuegbar_min": 150,
+        "geplant_min": 120,
+        "puffer_min": 30,
+        "auslastung_prozent": 80,
+        "status": "ok"
+      }
+    },
+    "ok": true,
+    "warnungen": [],
+    "alternativen": []
+  }
+}

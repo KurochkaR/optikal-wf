@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.git/
+.idea/
+.DS_Store
+runtime/
+.env
+tests/
+beispielausgaben/

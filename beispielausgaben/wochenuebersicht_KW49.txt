@@ -1,0 +1,42 @@
+WOCHENÜBERSICHT KW 49  |  Blickwerk Beispiel (fiktiv)
+Zeitraum: 2026-11-30 bis 2026-12-06   (erstellt 2026-11-28T09:00:00+01:00)
+HINWEIS: Entwurf für eine E-Mail, NICHT versendet. Übergaben sind SIMULIERT, nichts wurde veröffentlicht.
+KI-Quelle des Plans: MockAIProvider (feste Testantworten) (simuliert)
+
+1. IDEEN
+- W-01 [prio] Beschlagene Brille im Winter: 3 Tipps
+    Format: Kurzvideo ca. 30 s (Hochformat) | Zuständig: Person B | Aufwand: A 20 min + B 60 min
+    Kanäle/Termine: tiktok 01.12. 17:30, instagram 01.12. 17:30
+    Evidenz: einzelfund_unbestaetigt (Kennzahlen unbekannt, kein bestätigter Trend)
+- W-02 [prio] Adventsgeschenk: Sehtest und Gutschein
+    Format: Karussell (5 Slides) und Bild-Post | Zuständig: Person A | Aufwand: A 45 min + B 20 min
+    Kanäle/Termine: instagram 03.12. 11:00, facebook 03.12. 12:00
+    Evidenz: einzelfund_unbestaetigt (Kennzahlen unbekannt, kein bestätigter Trend)
+- W-03 [prio] Sehkomfort bei Bildschirmarbeit im Jahresendspurt
+    Format: Text-Post mit einer Grafik | Zuständig: Person B | Aufwand: A 15 min + B 40 min
+    Kanäle/Termine: linkedin 02.12. 08:30
+    Evidenz: einzelfund_unbestaetigt (Kennzahlen unbekannt, kein bestätigter Trend)
+- R-01 [reserve] Mythen zur Brillenpflege
+    Format: Kurzvideo | Zuständig: Person A | Aufwand: A 25 min + B 30 min
+    Kanäle/Termine: instagram 04.12. 11:00, tiktok 04.12. 11:00
+    Evidenz: keine (Kennzahlen unbekannt, kein bestätigter Trend)
+- R-02 [reserve] Kundenfrage: Eingewöhnung Gleitsichtbrille
+    Format: Post und Karussell | Zuständig: Person A | Aufwand: A 30 min + B 20 min
+    Kanäle/Termine: facebook 05.12. 10:00, instagram 05.12. 10:00
+    Evidenz: einzelfund_unbestaetigt (Kennzahlen unbekannt, kein bestätigter Trend)
+
+2. PERSONENZEITEN (nur Prioritäten, Budget unverändert)
+- Person A: 80 von 90 min (89 %), Puffer 10 min, ok
+- Person B: 120 von 150 min (80 %), Puffer 30 min, ok
+
+3. FREIGABESTATUS
+- W-01: Zustand 'uebergeben', Version 2, freigegeben von Person A (v2, Hash e14bbd8c)
+- W-02: Zustand 'zur_pruefung', Version 2, keine gültige Freigabe
+- W-03: Zustand 'entwurf', Version 1, keine gültige Freigabe
+
+4. SIMULIERTE ÜBERGABEN
+- W-01 v2 -> UEBERGEBEN_SIMULIERT (instagram, tiktok), Schlüssel W-01-e14bbd8ca18a6111
+
+5. OFFEN
+- Prioritäten noch nicht übergeben: W-02, W-03
+- Erfolgskennzahlen: unbekannt (keine Messdaten angebunden)

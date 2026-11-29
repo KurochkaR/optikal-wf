@@ -1,0 +1,121 @@
+{
+  "idea_id": "W-01",
+  "einstieg": "Du kommst aus der Kälte ins Warme – und siehst erst mal nichts. Kennst du das?",
+  "beitragstext": "Du kommst aus der Kälte ins Warme und deine Brille beschlägt sofort? Das passiert, wenn warme, feuchte Luft auf kalte Gläser trifft. Drei Dinge, die im Alltag helfen können: 1) Gläser lauwarm mit einem Tropfen mildem Spülmittel reinigen und mit einem sauberen Mikrofasertuch trocknen (bei beschichteten Gläsern vorher bei uns nachfragen). 2) Schal oder Maske so tragen, dass die Atemluft nicht nach oben zu den Gläsern strömt. 3) Passform prüfen lassen: Sitzt die Brille sehr nah am Gesicht, beschlägt sie schneller. Kommst du damit nicht weiter? Wir sehen uns deine Brille gern gemeinsam mit dir an. Termin: https://example.com/termin",
+  "rahmen": {
+    "format": "Hochformat 9:16, ca. 30 s, mit Untertiteln, ohne Voiceover",
+    "ort": "Eingangsbereich und Beratungstisch im Geschäft, Tageslicht",
+    "equipment": [
+      "Smartphone mit Stativ",
+      "Mikrofasertuch",
+      "Schal",
+      "lauwarmes Wasser in kleiner Schale",
+      "Testbrille (Teambrille, keine Kundenbrille)"
+    ],
+    "ton": "Musik nur aus rechtefreier Quelle; Untertitel sind Pflicht"
+  },
+  "produktionsplan": [
+    {
+      "nr": 1,
+      "einstellung": "Hook: Person B kommt „von draußen“ durch die Tür, Brille beschlägt (Brille vorher ca. 5 min draußen auskühlen lassen).",
+      "dauer_s": 3,
+      "hinweis": "Halbnah, Kamera auf Augenhöhe"
+    },
+    {
+      "nr": 2,
+      "einstellung": "Nahaufnahme beschlagene Gläser, Titel einblenden.",
+      "dauer_s": 5,
+      "hinweis": "Gegenlicht vom Fenster, Makro-Abstand ca. 20 cm"
+    },
+    {
+      "nr": 3,
+      "einstellung": "Tipp 1: Gläser unter lauwarmem Wasser abspülen, mit Mikrofasertuch trocknen.",
+      "dauer_s": 6,
+      "hinweis": "Von oben auf die Hände, kein Gesicht nötig"
+    },
+    {
+      "nr": 4,
+      "einstellung": "Tipp 2: Schal wird unter den Brillenrand gelegt, Atem-Dunst im Vergleich.",
+      "dauer_s": 6,
+      "hinweis": "Zwei kurze Takes (falsch/richtig) schneiden"
+    },
+    {
+      "nr": 5,
+      "einstellung": "Tipp 3: Person A justiert Nasenpads und Bügel an der Testbrille.",
+      "dauer_s": 6,
+      "hinweis": "Detailaufnahme Hände und Brille"
+    },
+    {
+      "nr": 6,
+      "einstellung": "Abschluss: Person B winkt, Endcard mit Terminhinweis.",
+      "dauer_s": 4,
+      "hinweis": "Endcard als statisches Bild, 4 s"
+    }
+  ],
+  "texteinblendungen": [
+    "Brille beschlägt? 🥶",
+    "3 Tipps für den Winter",
+    "1 · Lauwarm reinigen",
+    "2 · Schal unter den Brillenrand",
+    "3 · Passform prüfen lassen",
+    "Kurzer Check bei uns"
+  ],
+  "titelbild_idee": "Hochformat 9:16: Nahaufnahme einer beschlagenen Brille im Gegenlicht, oben große helle Schrift „Brille beschlägt?“ auf dunklem Verlauf. Text liegt in der mittleren Sicherheitszone, damit nichts von der Oberfläche der Plattform verdeckt wird.",
+  "termin_einladung": {
+    "text": "Wir schauen uns deine Brille gern gemeinsam mit dir an.",
+    "link": "https://example.com/termin"
+  },
+  "kanalvarianten": [
+    {
+      "channel": "tiktok",
+      "text": "Brille beschlägt, sobald du reinkommst? 🥶 3 Tipps in 30 Sekunden: lauwarm reinigen, Schal richtig tragen, Passform checken lassen. (Bei beschichteten Gläsern vorher kurz bei uns nachfragen.) Wir schauen gern drauf: https://example.com/termin?utm_source=tiktok&utm_medium=social&utm_campaign=kw49-beschlagene-brille #brille #winter #optiker #beschlageneBrille",
+      "overlays": [
+        "Brille beschlägt? 🥶",
+        "3 Tipps",
+        "1 Lauwarm reinigen",
+        "2 Schal unter den Brillenrand",
+        "3 Passform checken"
+      ],
+      "scheduled_at": "2026-12-01T17:30:00+01:00",
+      "unterschied": "Kurz, Hook im ersten Satz, Tipps nur als Stichworte, 5 kurze Einblendungen, vier Hashtags, Link direkt im Text."
+    },
+    {
+      "channel": "instagram",
+      "text": "Du kommst aus der Kälte ins Warme und siehst erst mal nichts? Das passiert, wenn warme, feuchte Luft auf kalte Gläser trifft. Drei Dinge, die im Alltag helfen können:\n\n1️⃣ Lauwarm reinigen: ein Tropfen mildes Spülmittel, gründlich abspülen, mit sauberem Mikrofasertuch trocknen. (Bei beschichteten Gläsern vorher bei uns nachfragen.)\n2️⃣ Schal unter den Brillenrand: Die Atemluft soll nicht nach oben zu den Gläsern strömen.\n3️⃣ Passform checken lassen: Sitzt die Brille sehr nah am Gesicht, beschlägt sie schneller. Wir justieren Nasenpads und Bügel.\n\nSpeichern lohnt sich, spätestens beim nächsten Kälteeinbruch. 😉\nTermin für den Brillencheck: https://example.com/termin?utm_source=instagram&utm_medium=social&utm_campaign=kw49-beschlagene-brille (Link auch in der Bio)\n\n#brille #optiker #winter #brillenpflege",
+      "overlays": [
+        "Brille beschlägt beim Reinkommen?",
+        "Warme Luft trifft auf kalte Gläser",
+        "Tipp 1: Lauwarm reinigen + Mikrofasertuch",
+        "Tipp 2: Schal unter den Brillenrand",
+        "Tipp 3: Passform prüfen lassen",
+        "Brillencheck? Link in der Bio"
+      ],
+      "scheduled_at": "2026-12-01T17:30:00+01:00",
+      "unterschied": "Längere Caption mit Erklärung und nummerierten Tipps, Speichern-Aufforderung, erklärende Einblendungen und Untertitel, Hinweis auf Link in der Bio."
+    }
+  ],
+  "aufwand_phasen": {
+    "produktion": {
+      "Person A": 5,
+      "Person B": 35
+    },
+    "varianten": {
+      "Person A": 0,
+      "Person B": 15
+    },
+    "abstimmung": {
+      "Person A": 5,
+      "Person B": 10
+    },
+    "freigabe": {
+      "Person A": 10,
+      "Person B": 0
+    }
+  },
+  "aufwand_details": "Produktion = Vorbereitung 5 + Dreh 20 + Schnitt 15 (B 35, A 5 beim Dreh). Varianten = Untertitel und zweite Schnittfassung (B 15). Abstimmung = Text und Rohschnitt (A 5, B 10). Freigabe = Vier-Augen-Prüfung durch Person A (10).",
+  "ki_quelle": {
+    "anbieter": "MockAIProvider (feste Testantworten)",
+    "simuliert": true,
+    "hinweis": "Feste Testantwort, keine echte KI-Generierung."
+  }
+}

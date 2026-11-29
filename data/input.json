@@ -1,0 +1,50 @@
+{
+  "betrieb": "Blickwerk Beispiel (fiktiv)",
+  "planungswoche": { "kw": 49, "von": "2026-11-30", "bis": "2026-12-06" },
+  "saisonaler_anlass": "Adventszeit und dunkle Jahreszeit (1. Advent: 29.11.2026)",
+  "tonalitaet": "freundlich, klar, alltagsnah; LinkedIn etwas sachlicher; keine Heilversprechen",
+  "zielgruppen": [
+    { "id": "Z1", "name": "Berufstätige 25–45 mit Bildschirmarbeit" },
+    { "id": "Z2", "name": "Brillenträger:innen im Alltag, 18–55" },
+    { "id": "Z3", "name": "Schenkende (Familie, Partner:innen) in der Adventszeit" },
+    { "id": "Z4", "name": "Arbeitgeber / HR im Umfeld (LinkedIn)" }
+  ],
+  "themen": [
+    "Brille im Winter (Beschlagen, Kälte)",
+    "Geschenkidee Sehtest und Gutschein",
+    "Sehkomfort bei Bildschirmarbeit",
+    "Brillenpflege und Mythen",
+    "Eingewöhnung Gleitsichtbrille"
+  ],
+  "personenzeiten_min_pro_woche": { "Person A": 90, "Person B": 150 },
+  "inspirationsfunde": [
+    {
+      "id": "INSP-001", "kanal": "TikTok",
+      "quelle": "https://example.com/fund/tt-0001",
+      "beschreibung": "Kurzvideo: Tipps gegen beschlagene Brillengläser",
+      "kennzahlen": { "views": null, "likes": null, "kommentare": null },
+      "einordnung": "Einzelfund, kein bestätigter Trend"
+    },
+    {
+      "id": "INSP-002", "kanal": "Instagram",
+      "quelle": "https://example.com/fund/ig-0002",
+      "beschreibung": "Karussell: Geschenkgutschein statt Standardgeschenk",
+      "kennzahlen": { "reichweite": null, "speicherungen": null },
+      "einordnung": "Einzelfund, kein bestätigter Trend"
+    },
+    {
+      "id": "INSP-003", "kanal": "LinkedIn",
+      "quelle": "https://example.com/fund/li-0003",
+      "beschreibung": "Beitrag zu Augenbelastung im Homeoffice und Jahresendspurt",
+      "kennzahlen": { "impressionen": null, "reaktionen": null },
+      "einordnung": "Einzelfund, kein bestätigter Trend"
+    },
+    {
+      "id": "INSP-004", "kanal": "Facebook",
+      "quelle": "https://example.com/fund/fb-0004",
+      "beschreibung": "Kundenfrage der Woche zur Gleitsicht-Eingewöhnung",
+      "kennzahlen": { "kommentare": null },
+      "einordnung": "Einzelfund, kein bestätigter Trend"
+    }
+  ]
+}
